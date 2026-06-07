@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "webgal-mygo.mygo",
+  "name": "WebGAL MyGO",
+  "version": "3.1.1",
+  "type": "custom",
+  "webgalVersion": "4.5.19",
+  "description": "MyGO专版引擎",
+  "maintainer": "WebGAL MyGO Team",
+  "license": "MPL-2.0",
+  "icon": "icons/icon-512.png",
+  "urls": {
+    "repository": "https://github.com/boomwwww/webgal-mygo",
+    "bugs": "https://github.com/boomwwww/webgal-mygo/issues"
+  }
+}
